@@ -33,7 +33,7 @@
     "webpack-node-externals": "^1.7.2"
   },
   "devDependencies": {
-    "nodemon": "^2.0.20",
+    "nodemon": "^3.1.14",
     "npm-run-all": "^4.1.3"
   }
 }
